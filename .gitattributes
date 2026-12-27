@@ -1,0 +1,4 @@
+# Keep Unix line endings so the shell scripts also work after a Windows checkout
+* text=auto eol=lf
+*.v linguist-language=Verilog
+vectors/*.txt linguist-generated

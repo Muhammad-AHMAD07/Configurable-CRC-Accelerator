@@ -1,0 +1,51 @@
+# Licensed foundry and EDA files: never commit these
+*.lib
+*.lib.gz
+*.db
+*.lef
+*.tlef
+*.gds
+*.gds.gz
+*.gdsii
+*.oas
+*.cdl
+*.captbl
+*.capTbl
+*.tch
+tcbn65*
+
+# Genus and Innovus output
+RPT/
+Netlist/
+syn/out/
+gls_logs/
+*.rpt
+*.sdf
+*.spef
+*.def
+*.enc
+*.enc.dat/
+genus.*
+innovus.*
+fv/
+INCA_libs/
+xcelium.d/
+timingReports/
+*.log
+*.log[0-9]*
+*.cmd
+*.cmd[0-9]*
+ncverilog.*
+waves.shm/
+
+# Simulation output
+build/
+*.vcd
+*.vvp
+
+# Python and editors
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
